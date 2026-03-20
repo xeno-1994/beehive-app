@@ -1,0 +1,174 @@
+# ================================================================
+#  🐝 BEEHive — .gitignore
+#  Files and folders that should NEVER be committed to Git
+# ================================================================
+
+
+# ---------------------------------------------------------------
+# 🔐 SENSITIVE / SECRET FILES — NEVER COMMIT THESE
+# ---------------------------------------------------------------
+
+# Your actual environment variables file (contains passwords & keys)
+.env
+.env.local
+.env.production
+.env.staging
+.env.test
+
+# Any file ending in .key, .pem, .cert (SSL certificates / private keys)
+*.key
+*.pem
+*.cert
+*.crt
+*.p12
+*.pfx
+
+
+# ---------------------------------------------------------------
+# 📁 UPLOADED DOCUMENTS (BEEHive document vault)
+# ---------------------------------------------------------------
+# These are client files uploaded to the platform — never commit them
+
+uploads/
+documents/
+vault/
+
+
+# ---------------------------------------------------------------
+# 🗄️  DATABASE FILES
+# ---------------------------------------------------------------
+
+# SQLite local database
+*.db
+*.sqlite
+*.sqlite3
+beehive.db
+
+# PostgreSQL dump files
+*.sql.backup
+*.dump
+
+
+# ---------------------------------------------------------------
+# 📦 NODE.JS / NPM
+# ---------------------------------------------------------------
+
+# Dependencies folder — always reinstalled via npm install
+node_modules/
+
+# NPM debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Package lock files (optional — remove the line below if you want to commit it)
+# package-lock.json
+
+# NPM cache
+.npm/
+
+
+# ---------------------------------------------------------------
+# 📋 LOG FILES
+# ---------------------------------------------------------------
+
+*.log
+logs/
+*.log.*
+combined.log
+error.log
+access.log
+
+
+# ---------------------------------------------------------------
+# 🏗️  BUILD / DIST OUTPUT
+# ---------------------------------------------------------------
+
+dist/
+build/
+out/
+.output/
+public/build/
+
+
+# ---------------------------------------------------------------
+# 💻 OPERATING SYSTEM FILES
+# ---------------------------------------------------------------
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+
+# ---------------------------------------------------------------
+# 🛠️  CODE EDITOR FILES
+# ---------------------------------------------------------------
+
+# VS Code (keep .vscode/settings.json if you want shared settings)
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# JetBrains (WebStorm, IntelliJ)
+.idea/
+*.iml
+*.iws
+
+# Vim / Emacs swap files
+*.swp
+*.swo
+*~
+
+
+# ---------------------------------------------------------------
+# ☁️  DEPLOYMENT & CLOUD
+# ---------------------------------------------------------------
+
+# Vercel
+.vercel/
+
+# Netlify
+.netlify/
+
+# Heroku
+.heroku/
+
+# Docker (keep Dockerfile and docker-compose.yml committed)
+.dockerignore
+
+
+# ---------------------------------------------------------------
+# 🧪 TESTING & COVERAGE
+# ---------------------------------------------------------------
+
+coverage/
+.nyc_output/
+*.lcov
+test-results/
+
+
+# ---------------------------------------------------------------
+# ⚡ MISC TEMP FILES
+# ---------------------------------------------------------------
+
+*.tmp
+*.temp
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+

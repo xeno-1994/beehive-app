@@ -1,0 +1,109 @@
+{
+  "company": {
+    "name": "Your Company (Pty) Ltd",
+    "registration": "",
+    "turnover": 0,
+    "fyEnd": "",
+    "seta": "",
+    "verifier": "BEEVER",
+    "auditDate": "2026-05-01",
+    "champion": {
+      "name": "BBBEE Admin",
+      "email": "xeno199455@gmail.com"
+    },
+    "currentLevel": 3,
+    "totalScore": 71.4
+  },
+  "users": [
+    {
+      "id": 1,
+      "name": "BBBEE Admin",
+      "email": "admin@company.co.za",
+      "password": "demo1234",
+      "role": "admin",
+      "dept": "Administration"
+    },
+    {
+      "id": 2,
+      "name": "HR Manager",
+      "email": "hr@company.co.za",
+      "password": "demo1234",
+      "role": "hr",
+      "dept": "Human Resources"
+    },
+    {
+      "id": 3,
+      "name": "Finance Manager",
+      "email": "finance@company.co.za",
+      "password": "demo1234",
+      "role": "finance",
+      "dept": "Finance"
+    },
+    {
+      "id": 4,
+      "name": "Chief Executive",
+      "email": "ceo@company.co.za",
+      "password": "demo1234",
+      "role": "exec",
+      "dept": "Executive"
+    }
+  ],
+  "emailSettings": {
+    "smtpHost": "smtp.gmail.com",
+    "smtpPort": "587",
+    "smtpUser": "xeno199455@gmail.com",
+    "smtpPass": "ilsjsvrrectnyivd",
+    "smtpFrom": "xeno199455@gmail.com",
+    "recipients": {
+      "admin": [
+        "xeno199455@gmail.com"
+      ],
+      "hr": [
+        "xeno199455@gmail.com"
+      ],
+      "finance": [
+        "xeno199455@gmail.com"
+      ],
+      "procurement": [
+        "xeno199455@gmail.com"
+      ],
+      "legal": [
+        "xeno199455@gmail.com"
+      ],
+      "executive": [
+        "xeno199455@gmail.com"
+      ],
+      "all": [
+        "xeno199455@gmail.com"
+      ]
+    },
+    "enabled": {
+      "auditCountdown": true,
+      "missingDocuments": true,
+      "supplierExpiry": true,
+      "weeklyScore": true,
+      "sdlReminder": true,
+      "wspAtrDeadline": true,
+      "eea2Reminder": true,
+      "esdBelowThreshold": true,
+      "taskOverdue": true,
+      "documentUploaded": true,
+      "newEmployee": true,
+      "fraudDetected": true,
+      "levelChange": true,
+      "certExpiring": true,
+      "monthlyDigest": true
+    }
+  },
+  "notificationLog": [
+    {
+      "id": 1773995099863,
+      "type": "success",
+      "title": "SMTP Test",
+      "to": "xeno199455@gmail.com",
+      "date": "2026-03-20T08:24:59.863Z",
+      "status": "sent"
+    }
+  ],
+  "lastLevel": 3
+}
